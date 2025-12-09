@@ -1,0 +1,6 @@
+2025-12-03 22:49:23.759426 - deposit - Deposited 2000. New balance: 2000
+2025-12-03 22:51:24.723682 - deposit - Deposited 1000. New balance: 1000
+2025-12-03 22:51:32.485753 - withdraw - Withdrew 200. New balance: 800
+2025-12-04 00:00:36.326128 - deposit - Deposit amount must be > 0!
+2025-12-04 00:00:58.791865 - withdraw - Insufficient balance!
+2025-12-04 00:01:10.546450 - withdraw - Withdraw amount must be > 0!
